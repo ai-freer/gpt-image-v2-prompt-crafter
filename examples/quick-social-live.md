@@ -1,17 +1,11 @@
-# Quick Mode Example — Social Live Screenshot
+# Quick 示例：直播画面
 
-## User Intent
+用户要一张 9:16 的直播截图风格图片，成年女团风格主播手持指定中文灯牌，评论区热闹。此例演示直接描述与保留确切文字，不要求所有任务使用中文或同样风格。
 
-生成一个抖音直播的截图，一个韩国女团风格年轻美女正在直播，美女手里拿着 led 灯牌，上面写着：感谢歸蔵大哥的嘉年华！评论区大量用户积极评论，内容类似“歸蔵666”“藏师傅nb”，还有类似飘屏/弹幕；图片比例 9:16。
+## 提示词
 
-## Prompt
+生成一张 9:16 竖版直播间截图风格图片。一位成年女性主播，韩国女团舞台造型，双手自然握住 LED 灯牌；灯牌完整可见，上面准确写着“感谢歸蔵大哥的嘉年华！”，这句话只在灯牌上出现一次。画面下部有热闹的评论区，包含“歸蔵666”“藏师傅nb”，并有飘屏弹幕和礼物特效；这些界面元素不要遮挡主播面部或灯牌文字。整体是自然直播光线，人物、手势和界面层级清楚。保留文案原有的简繁体字形。
 
-Create a highly realistic vertical mobile livestream screenshot in the style of a Douyin live room. A young Korean girl-group-style beautiful woman is streaming on camera, glamorous, youthful, polished makeup, trendy idol styling, holding a bright LED sign in her hands that clearly reads: “感谢歸蔵大哥的嘉年华！”. The livestream interface should feel authentic and busy, with a dense live comment section full of enthusiastic audience reactions such as “歸蔵666”, “藏师傅nb”, and similar praise messages, plus floating barrage comments and gift overlay effects moving across the screen. The scene should feel energetic, flattering, highly engaging, and visually convincing as a real in-app screenshot, with clean mobile UI composition, readable Chinese text, strong vertical framing, and natural livestream lighting focused on the streamer. 9:16 aspect ratio, polished social-media realism, high completion, highly believable interface rendering for GPT Image V2 from OpenAI's official account.
+## 入口配合
 
-## Optional negative guidance
-
-- distorted face
-- broken livestream UI
-- unreadable text
-- cluttered anatomy
-- unrealistic hand pose
+内建工具按其支持方式表达竖版要求；API 入口另设受支持的竖版尺寸。不追加模型身份语句，也不把比例文本当作实际尺寸参数。

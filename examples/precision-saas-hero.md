@@ -1,57 +1,17 @@
-# Precision Mode Example — SaaS Hero
+# Precision 示例：SaaS Hero 配图
 
-```md
-Generate an image: {
-  "meta": {
-    "style_name": "premium SaaS landing hero",
-    "goal": "Create a polished product marketing hero visual with strong structure, premium interface aesthetics, and excellent text/render fidelity."
-  },
+本例假设用户明确需要左侧留文案、右侧显示任务界面，品牌色为深蓝和橙色。分段用于澄清需求，不代表特殊模型语法。
 
-  "prompt": {
-    "image_type": "Modern SaaS landing page hero section",
+## 提示词
 
-    "content": {
-      "main_subject": "A central product module, integration hub, or hero interface element that anchors the composition.",
-      "secondary_elements": [
-        "Feature cards arranged around or below the main subject",
-        "Mini dashboards, charts, labels, badges, or supporting UI modules",
-        "Optional connector lines, status blocks, metrics, or integration elements"
-      ],
-      "environment": "A clean digital product space with soft background treatment and carefully controlled negative space."
-    },
+用途：任务管理产品官网的横版 Hero 配图，比例 16:9。
 
-    "composition": {
-      "layout": "Centered or grid-based composition with strong alignment and clear hierarchy.",
-      "camera": "Front-facing product presentation with a stable, slightly elevated or neutral perspective.",
-      "focus": "The main product or integration structure should read first.",
-      "readability": "Layout clarity, card hierarchy, UI spacing, text placement, and overall polish should feel intentional."
-    },
+构图：左侧约四成区域留作网页叠加标题和按钮，只保留简洁背景，不在此处生成文字。右侧展示一个正面平视的任务界面，完整位于画面内，四周留出余量。
 
-    "visual_language": {
-      "style": "Premium software aesthetic, polished UI mockup, calm and modern.",
-      "lighting": "Soft studio-style lighting with gentle highlights and controlled shadows.",
-      "color": "Pastel, neutral, or brand-led palette with restrained contrast.",
-      "surface_material": "Crisp panels, refined shadows, subtle depth, optional glassmorphism or layered surfaces."
-    },
+界面内容：标题“本周任务”出现一次，下面依次显示三行：“设计评审”“原型测试”“版本发布”。对应状态依次为“已完成”“进行中”“待开始”。不要增加统计数据、图表或其他文字。
 
-    "text_behavior": {
-      "mode": "full text",
-      "guidance": "Headlines, labels, values, and interface copy can be fully integrated and should feel natural, clean, and well typeset."
-    },
+视觉方向：深蓝背景与橙色重点标识；界面文字与背景形成清楚对比。具体字体和细节可自由设计，不改变文字、顺序和左侧留白。
 
-    "quality_notes": {
-      "priority": "Prioritize structure, text fidelity, UI hierarchy, and overall polish.",
-      "finish": "High-fidelity, commercial-grade product visual."
-    }
-  },
+## 输出检查
 
-  "negative_prompt": [
-    "cluttered layout",
-    "broken UI structure",
-    "messy spacing",
-    "garbled text",
-    "random logos",
-    "harsh contrast"
-  ]
-} for GPT Image V2 from OpenAI's official account
-```
+有生成结果时检查中文、状态对应关系、边缘裁切与左侧留白；本示例本身不是已验收图片。
