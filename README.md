@@ -2,7 +2,7 @@
 
 把图像需求整理成生成、参考图合成和编辑提示词，适用于订阅内建 GPT Image，以及用户指定的 OpenAI API、Lt4Net 等服务。它不接管供应商选择，不需要配置凭据，也不自行调用生图。
 
-Skill 名称：`gpt-image-prompt-crafter`；版本：`2.0.0`。原名称 `gpt-image-v2-prompt-crafter` 已更名；仓库 URL 暂保持不变。迁移已有安装时替换旧 Skill 入口，避免两个版本同时触发。
+Skill 名称：`gpt-image-prompt-crafter`；版本：`2.1.0`。原名称 `gpt-image-v2-prompt-crafter` 已更名；仓库 URL 暂保持不变。迁移已有安装时替换旧 Skill 入口，避免两个版本同时触发。
 
 ## 使用
 
@@ -16,9 +16,13 @@ Quick 使用自然语言，Precision 按需分段；两者不是质量等级。�
 ## 文件
 
 - [SKILL.md](SKILL.md)：主指南与入口边界。
-- [场景手册](prompts/GPT-Image-Prompt-Handbook.md)：六类场景的可选提醒。
+- [场景手册](prompts/GPT-Image-Prompt-Handbook.md)：十一类场景的可选提醒与风格、分步写法。
 - [能力与入口](prompts/capabilities.md)：截至 2026-10-25 的官方 2.5 参照及验证方法。
-- [Quick 示例](examples/quick-social-live.md)、[Precision 示例](examples/precision-saas-hero.md)、[参考图与编辑](examples/reference-edit.md)。
+- [Quick 示例](examples/quick-social-live.md)、[Precision 示例](examples/precision-saas-hero.md)、[参考图与编辑](examples/reference-edit.md)、[局部替换](examples/local-replace.md)、[多格叙事](examples/multi-panel.md)、[数据信息图](examples/data-infographic.md)。
+
+## 2.1 升级
+
+依据公开案例库（歸藏 guizang-s-prompt，130 条）的逐条分析：场景手册新增信息图/数据可视化、字体海报、多格/分镜、图标/系列资产、照片风格化五类；补充参考范围限定、数据映射且不编造、先构图后加字的分步策略、风格规则化表达、可复用模板占位、刻意不完美的真实感，以及视觉标记属入口能力；新增三个示例。这些改动来自案例归纳，未经真实生图 A/B 对照验证。
 
 ## 2.0 升级
 
