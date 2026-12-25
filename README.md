@@ -33,3 +33,7 @@ Quick 使用自然语言，Precision 按需分段；两者不是质量等级。�
 删除模型“激活语句”和半 JSON 精度优越的暗示；精简固定模板；补齐确切文字、参考图分工、编辑保留和针对缺陷的修正。参数与画面意图分离，服务限制留在各自执行层。内建 GPT Image 的具体版本及暴露选项以宿主为准，不把 API 文档当作订阅产品能力承诺。
 
 本仓库提供提示方法，未声称通过对照生图证明优于用户原话或旧版。文档、安装校验与真实生图验收分别报告。
+
+## 许可证
+
+本仓库采用 MIT + NO CLAUDE License (MITNC-1.0)，`SPDX-License-Identifier: LicenseRef-MITNC-1.0`。完整条款见 [LICENSE](LICENSE)，官方文本见 [the-shop/mitnc v1.0](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE)。
